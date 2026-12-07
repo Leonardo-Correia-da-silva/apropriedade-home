@@ -79,7 +79,7 @@ export const searchProperties: SearchProperty[] = [
     title: "Condomínio Fazenda Duas Marias Jaguariúna",
     titleEn: "Fazenda Duas Marias Condominium, Jaguariúna",
     location: "Jaguariúna, SP",
-    price: "R$ 14.980.000,00",
+    price: "R$ 20.000.000,00",
     image: "/categorias/casas_urbanas/duasMarias/45.jpg",
     beds: 6, baths: 10, cars: 8, totalArea: "10.004m²", builtArea: "850m²"
   },
